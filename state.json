@@ -1,0 +1,85 @@
+{
+  "version": 10,
+  "files": {
+    "main.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "config.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "sentinel.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "watchers.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "notifier.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "utils.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "integrations.py": {
+      "name": "integrations.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "config.py",
+        "utils.py"
+      ],
+      "failures": 1
+    },
+    "event_storage.py": {
+      "name": "event_storage.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "config.py",
+        "utils.py"
+      ],
+      "failures": 2
+    },
+    "reporting.py": {
+      "name": "reporting.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "event_storage.py",
+        "config.py",
+        "utils.py"
+      ],
+      "failures": 2
+    },
+    "cli_commands.py": {
+      "name": "cli_commands.py",
+      "module": "cli",
+      "status": "skipped",
+      "dependencies": [
+        "config.py",
+        "sentinel.py",
+        "reporting.py",
+        "utils.py"
+      ],
+      "failures": 2
+    }
+  },
+  "last_updated": "2026-05-21T14:11:32.031433"
+}
